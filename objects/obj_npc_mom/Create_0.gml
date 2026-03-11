@@ -1,0 +1,1 @@
+npc_dialog = ["Fuck you Bo" , "Fuck you A"]

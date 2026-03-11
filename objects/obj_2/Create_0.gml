@@ -1,0 +1,1 @@
+npc_dialog = ["I fucking hate you" , "Please kill yourself"]

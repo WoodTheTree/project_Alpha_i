@@ -1,0 +1,1 @@
+npc_dialog = "Do you remember it"

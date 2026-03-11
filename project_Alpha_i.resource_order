@@ -1,0 +1,7 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"obj_dummy","order":1,"path":"objects/obj_dummy/obj_dummy.yy",},
+    {"name":"rm_Alpha_i","order":1,"path":"rooms/rm_Alpha_i/rm_Alpha_i.yy",},
+  ],
+}
