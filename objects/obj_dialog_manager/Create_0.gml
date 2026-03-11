@@ -1,5 +1,5 @@
 dialog_open = false;
-npc_dialog = [];
+dialog_text = [];
 text_index = 0;
 
 

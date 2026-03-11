@@ -1,3 +1,3 @@
-target_x = 65;
-target_y = 13;
-target_room = rm_staircase
+target_x = 80;
+target_y = 32;
+target_room = rm_Alpha_i

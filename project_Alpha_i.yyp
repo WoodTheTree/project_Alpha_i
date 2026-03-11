@@ -46,7 +46,6 @@
     {"id":{"name":"obj_warp_block","path":"objects/obj_warp_block/obj_warp_block.yy",},},
     {"id":{"name":"obj_warp","path":"objects/obj_warp/obj_warp.yy",},},
     {"id":{"name":"rm_Alpha_i","path":"rooms/rm_Alpha_i/rm_Alpha_i.yy",},},
-    {"id":{"name":"rm_staircase","path":"rooms/rm_staircase/rm_staircase.yy",},},
     {"id":{"name":"rm_theroom","path":"rooms/rm_theroom/rm_theroom.yy",},},
     {"id":{"name":"scr_macros","path":"scripts/scr_macros/scr_macros.yy",},},
     {"id":{"name":"spr_2","path":"sprites/spr_2/spr_2.yy",},},
@@ -69,7 +68,6 @@
   "RoomOrderNodes":[
     {"roomId":{"name":"rm_Alpha_i","path":"rooms/rm_Alpha_i/rm_Alpha_i.yy",},},
     {"roomId":{"name":"rm_theroom","path":"rooms/rm_theroom/rm_theroom.yy",},},
-    {"roomId":{"name":"rm_staircase","path":"rooms/rm_staircase/rm_staircase.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

@@ -1,7 +1,15 @@
 {
   "FolderOrderSettings":[],
   "ResourceOrderSettings":[
-    {"name":"obj_dummy","order":1,"path":"objects/obj_dummy/obj_dummy.yy",},
+    {"name":"obj_2","order":5,"path":"objects/obj_2/obj_2.yy",},
+    {"name":"obj_dialog_manager","order":4,"path":"objects/obj_dialog_manager/obj_dialog_manager.yy",},
+    {"name":"obj_dummy","order":8,"path":"objects/obj_dummy/obj_dummy.yy",},
+    {"name":"obj_npc_mom","order":7,"path":"objects/obj_npc_mom/obj_npc_mom.yy",},
+    {"name":"obj_npc_parent","order":1,"path":"objects/obj_npc_parent/obj_npc_parent.yy",},
+    {"name":"obj_npc_wood","order":2,"path":"objects/obj_npc_wood/obj_npc_wood.yy",},
+    {"name":"obj_wall","order":3,"path":"objects/obj_wall/obj_wall.yy",},
+    {"name":"obj_warp_block","order":9,"path":"objects/obj_warp_block/obj_warp_block.yy",},
+    {"name":"obj_warp","order":6,"path":"objects/obj_warp/obj_warp.yy",},
     {"name":"rm_Alpha_i","order":1,"path":"rooms/rm_Alpha_i/rm_Alpha_i.yy",},
   ],
 }
